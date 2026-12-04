@@ -88,9 +88,7 @@ However, I'm always open to discussing my work and sharing insights about my dev
 Feel free to contact me if you would like to:
 
 - Learn more about my projects.
-- Discuss architecture and implementation.
 - Ask about technologies and tools I've used.
-- Explore potential collaborations.
 
 ---
 
